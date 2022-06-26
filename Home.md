@@ -1,3 +1,3 @@
 # ALZ landing zone Terraform module
 
-[Examples](examples/Home)
+[Examples](./examples/Home.md)
