@@ -13,14 +13,20 @@ Even when authenticating using Azure CLI, we must set the subscription context w
 provider "azurerm" {
   features {}
 
-  # ... other authentication arguments, depending on configuraiton
+  # ... other authentication arguments, depending on configuraiton,
+  # but typically we set the following either here or
+  # using environment variables:
 
   subscription_id = "00000000-0000-0000-0000-000000000000"
   tenant_id       = "00000000-0000-0000-0000-000000000000"
 }
 ```
 
+This configuration couples a provider declaration with a subscripiton.
+If you want to deploy resources to a different subscription, you must create a new provider.
+
 [comment]: # (Link labels below, please sort a-z, thanks!)
+
 [github_azapi]: https://github.com/Azure/terraform-provider-azapi
 [github_azurerm]: https://github.com/hashicorp/terraform-provider-azurerm
 [hashicorp_azurerm_auth_to_azure]: https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs#authenticating-to-azure
