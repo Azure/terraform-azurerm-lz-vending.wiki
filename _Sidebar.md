@@ -2,5 +2,5 @@
 ## ALZ landing zone Terraform module
 <!-- markdownlint-restore -->
 
-[Home](Home)
-[Examples](Examples)
+- [Home](Home)
+- [Examples](Examples)
