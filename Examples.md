@@ -1,3 +1,3 @@
 # Examples
 
-[Example 1](Examples-1)
+[Example 1](Examples-1-HubAndSpoke)

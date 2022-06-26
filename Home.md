@@ -2,6 +2,4 @@
 
 Test image
 
-![journey](./images/journey.png)
-
 [Examples](Examples)
