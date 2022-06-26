@@ -4,7 +4,7 @@ rather than the more common [AzureRM][github_azurerm] provider from Hashicorp.
 
 ## A bit about AzureRM
 
-Before we can deploy resources ugin AzureRM, we must declare a provider.
+Before we can deploy resources using AzureRM, we must declare a provider.
 When we configure the provider, we set arguments or environment variables depending on how we want to [authenticate][hashicorp_azurerm_auth_to_azure].
 However, we must always use a `subscription_id` and a `tenant_id`.
 Even when authenticating using Azure CLI, we must set the subscription context with `az account set --subscription="<subscription_id>"`.
